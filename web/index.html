@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amity University Bengaluru — Campus AI Assistant</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">AU</div>
+        <div>
+          <h1>Amity Bengaluru AI</h1>
+          <p class="subtitle">Campus RAG + LLM Assistant</p>
+        </div>
+      </div>
+
+      <div class="status-card" id="status-card">
+        <div class="status-row">
+          <span class="label">Backend</span>
+          <span class="pill" id="provider-pill">loading...</span>
+        </div>
+        <div class="status-row">
+          <span class="label">Indexed Chunks</span>
+          <span id="chunk-count">-</span>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h2>Try Asking</h2>
+        <div class="sample-prompts">
+          <button class="prompt-btn" data-prompt="Where is Amity University Bengaluru located?">
+            Campus address & location
+          </button>
+          <button class="prompt-btn" data-prompt="What B.Tech specializations are offered?">
+            B.Tech CSE & AI/ML programs
+          </button>
+          <button class="prompt-btn" data-prompt="Which entrance exams are accepted for MBA and scholarships?">
+            MBA exams & scholarships
+          </button>
+          <button class="prompt-btn" data-prompt="Tell me about hostels, library, and moot court facilities.">
+            Hostels & campus facilities
+          </button>
+          <button class="prompt-btn" data-prompt="What Law degrees does Amity Law School offer?">
+            Law programs (BA LLB / BBA LLB)
+          </button>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h2>Knowledge Sources</h2>
+        <ul class="source-list" id="source-list"></ul>
+      </div>
+
+      <button class="clear-btn" id="clear-chat-btn">Clear Conversation</button>
+    </aside>
+
+    <main class="chat-panel">
+      <header class="chat-header">
+        <div>
+          <h2>Amity University Bengaluru Assistant</h2>
+          <p>Grounded answers with document citations from the campus knowledge base</p>
+        </div>
+      </header>
+
+      <section class="messages" id="messages">
+        <div class="message assistant">
+          <div class="bubble">
+            <p>
+              Welcome! I am the <strong>Amity University Bengaluru</strong> AI Campus Assistant.
+              Ask me about engineering, management, law programs, eligibility, entrance tests,
+              merit scholarships, hostels, or campus facilities.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <form class="composer" id="chat-form">
+        <input
+          type="text"
+          id="question-input"
+          placeholder="Ask about Amity University Bengaluru..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" id="send-btn">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
