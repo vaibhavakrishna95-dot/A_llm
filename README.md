@@ -1,4 +1,4 @@
-\# Amity University Bengaluru — College LLM Assistant
+# Amity University Bengaluru — College LLM Assistant
 
 An open-source, domain-specific **College AI Assistant** built with a **Hybrid RAG (Retrieval-Augmented Generation)** engine and a **LoRA/QLoRA fine-tuning pipeline**, using **Amity University Bengaluru** as the reference campus.
 
